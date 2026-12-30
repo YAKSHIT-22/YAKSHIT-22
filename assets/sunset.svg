@@ -26,9 +26,9 @@
 <ellipse cx="993" cy="215" rx="470" ry="400" fill="url(#glow)"/>
 <circle cx="993" cy="186" r="122" fill="url(#sun)"/>
 <g id="flock" fill="#33170f">
-  <use xlink:href="#bird" transform="translate(735 169) scale(.42)"/>
-  <use xlink:href="#bird" transform="translate(783 144) rotate(21) scale(.62)"/>
-  <use xlink:href="#bird" transform="translate(819 169) rotate(-10) scale(.32)"/>
+  <use xlink:href="#bird" transform="translate(762 179) scale(.42)"/>
+  <use xlink:href="#bird" transform="translate(803 130) rotate(21) scale(.62)"/>
+  <use xlink:href="#bird" transform="translate(839 159) rotate(-10) scale(.32)"/>
   <use xlink:href="#bird" transform="translate(855 122) rotate(-5) scale(.44)"/>
   <use xlink:href="#bird" transform="translate(884 139) rotate(12) scale(.29)"/>
   <use xlink:href="#bird" transform="translate(915 109) rotate(9) scale(.33)"/>

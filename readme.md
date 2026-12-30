@@ -1,42 +1,55 @@
-<a href="https://yakshit.vercel.app/"><img src="./assets/sunset.svg" width="100%" alt="Yakshit Garg — Creative Developer and AI Test Engineer. Visit my portfolio."></a>
+<a href="https://yakshit.vercel.app/"><img src="./assets/sunset.svg" width="100%" alt="Yakshit Garg — Creative Developer and AI Test Engineer. Open my portfolio."></a>
 
 <p align="center">
-  <a href="https://yakshit.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/yakshit-garg/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
-  <a href="mailto:yakshitgarg25@gmail.com"><strong>Email ↗</strong></a>
+  <a href="https://yakshit.vercel.app/"><img src="./assets/portfolio.svg" width="24%" alt="Portfolio"></a> &nbsp;
+  <a href="https://www.linkedin.com/in/yakshit-garg/"><img src="./assets/linkedin.svg" width="24%" alt="LinkedIn"></a> &nbsp;
+  <a href="mailto:yakshitgarg25@gmail.com"><img src="./assets/email.svg" width="24%" alt="Email"></a>
 </p>
 
-I’m **Yakshit**, a developer in Hyderabad, India. At **Optmyzr**, I build Playwright test suites and AI agents that turn feature specs into test cases. After work, I experiment with typography and 3D on the web.
+I’m **Yakshit**, a developer in Hyderabad, India. At **Optmyzr**, I build AI agents that turn feature specs into Playwright tests. After work, I build for the browser. Lately that’s meant teaching a character to climb walls and a robot to react to touch.
 
-## Selected projects
+## <img src="./assets/spark.svg" width="20" alt=""> Latest builds
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/YAKSHIT-22/floema"><img src="./assets/floema.webp" width="100%" alt="Floema — gold threads looped into a ring"></a>
-      <h3><a href="https://github.com/YAKSHIT-22/floema">Floema</a></h3>
-      <p>I rebuilt a jewellery catalogue with animated transitions between four collections.</p>
-      <p><code>JavaScript</code> <code>GSAP</code></p>
+    <td width="40%"><a href="https://dead-campus-northbridge.vercel.app/"><img src="./assets/campus.jpg" width="100%" alt="Play Dead Campus, a browser survival game"></a></td>
+    <td>
+      <h3><a href="https://dead-campus-northbridge.vercel.app/">Dead Campus</a></h3>
+      <p>A browser survival game. Run along walls and climb across campus to escape the outbreak.</p>
+      <p><code>Three.js</code> <code>WebGL</code></p>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/YAKSHIT-22/certifylink"><img src="./assets/certify.webp" width="100%" alt="CertifyLink — a blue verification seal on a certificate"></a>
-      <h3><a href="https://github.com/YAKSHIT-22/certifylink">CertifyLink</a></h3>
-      <p>I built a tool for issuing certificates that anyone can verify with a QR code.</p>
-      <p><code>React</code> <code>Node.js</code> <code>MongoDB</code></p>
+  </tr>
+  <tr>
+    <td width="40%"><a href="https://www.orchardads.in/"><img src="./assets/orchard.png" width="100%" alt="Open OrchardAds for Apple Ads"></a></td>
+    <td>
+      <h3><a href="https://www.orchardads.in/">OrchardAds</a></h3>
+      <p>Track keywords and automate bids for Apple Ads. See the separate <a href="https://github.com/YAKSHIT-22/orchardads">TikTok Ads edition</a>.</p>
+      <p><code>Next.js</code> <code>Prisma</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="40%"><a href="https://www.heynimo.in/"><img src="./assets/nimo.webp" width="100%" alt="Meet Nimo, a dashboard companion concept"></a></td>
+    <td>
+      <h3><a href="https://www.heynimo.in/">Nimo</a></h3>
+      <p>A playground for a dashboard robot that reacts to touch. <a href="https://github.com/YAKSHIT-22/NimoCuteCompanionWebsite">View the code</a>.</p>
+      <p><code>TypeScript</code> <code>GSAP</code></p>
     </td>
   </tr>
 </table>
 
-[**AALA**](https://github.com/YAKSHIT-22/AI-Assisted-Insurance-Policy-and-Gamification-Platform-UI) explores rewards for insurance customers. My [**portfolio**](https://github.com/YAKSHIT-22/Dev-Portfolio-4.0) is where I experiment with Three.js and GSAP.
+## <img src="./assets/spark.svg" width="20" alt=""> Behind the tests
 
-## How I work
+At Optmyzr, my test generation work cut manual scripting time by **about 40%**. I also use k6 to catch performance bottlenecks and mentor junior engineers on writing tests that are easy to maintain.
 
-- **Interfaces** — I sketch in Figma, build in React and Next.js, and use GSAP for motion.
-- **Testing** — I use Playwright for browser flows and k6 to see how an application behaves under load.
-- **Mentoring** — I help junior engineers decide which cases to automate and how to keep a test suite maintainable.
+<details>
+  <summary><strong>Education and certifications</strong></summary>
+  <ul>
+    <li>BE in Computer Science and Engineering · Chitkara University</li>
+    <li>ISTQB Certified Tester Foundation Level</li>
+    <li>GitHub Foundations</li>
+  </ul>
+</details>
 
-I studied computer science at **Chitkara University** and hold **ISTQB Foundation Level** and **GitHub Foundations** certifications.
+<br>
 
----
-
-**Working on creative web development or test automation?** [Let’s talk.](mailto:yakshitgarg25@gmail.com)
+<a href="mailto:yakshitgarg25@gmail.com"><img src="./assets/dusk.svg" width="100%" alt="Let’s talk — email Yakshit at yakshitgarg25@gmail.com"></a>
